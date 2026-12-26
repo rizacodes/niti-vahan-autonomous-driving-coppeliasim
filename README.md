@@ -8,7 +8,7 @@ arena using its camera.
 
 **Video of our final run:** https://youtu.be/-UKLrXJskp8?si=S8Dyv7DgnaqClTWA
 
-## What the car does:
+## What the car does
 - Follows the lane using a bird's-eye view of the road
 - Recognises signs by colour and shape (Hospital, Speed 40, Parking)
 - Halts for 5 seconds at the hospital pickup
