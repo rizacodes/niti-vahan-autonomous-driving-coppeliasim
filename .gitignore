@@ -217,6 +217,17 @@ tempCodeRunnerFile.py
 # Marimo
 marimo/_static/
 marimo/_lsp/
+
+# eYRC run files, videos, zips, task files
+NV_Task*_run*.csv
+*.mp4
+*.mov
+*.mkv
+*.zip
+*.ttt
+*.pdf
+.DS_Store
+Thumbs.db
 __marimo__/
 
 # Streamlit
